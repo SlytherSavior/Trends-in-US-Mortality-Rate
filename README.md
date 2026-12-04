@@ -23,7 +23,7 @@ The completed poster is included as `SHRIJANPOSTERFINAL.pdf`.
 
 ```text
 .
-├── Shrijan_Project2_Part1.ipynb   # Data analysis and visualizations
+├── DataAnalysis.ipynb   # Data analysis and visualizations
 ├── SHRIJANPOSTERFINAL.pdf         # Final poster presentation
 ├── dataset/                       # NCHS source and derived CSV datasets
 │   ├── dataset.csv                    # Base NCHS leading causes of death dataset (1999–2017)
