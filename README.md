@@ -1,6 +1,6 @@
 # Trends in US Mortality Rate
 
-This project explores trends in US mortality data from the National Center for Health Statistics (NCHS). It uses a Jupyter Notebook to clean the data and create visualizations for a poster presentation about changes in age-adjusted death rates across states and leading causes of death.
+This project explores trends in US mortality data from the National Center for Health Statistics (NCHS).
 
 ## Overview
 
