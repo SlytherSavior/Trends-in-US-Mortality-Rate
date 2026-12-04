@@ -34,7 +34,14 @@ The completed poster is included as `SHRIJANPOSTERFINAL.pdf`.
 │   ├── average_deaths.csv             # Annual mean deaths per state/DC across the 10 causes
 │   ├── new_df.csv                     # State-level specific causes with Average Deaths column
 │   ├── US_aggregate.csv               # US national totals for "All causes" (1999–2017)
-│   └── US_sorted.csv                  # US national "All causes" data sorted chronologically
+│   ├── US_sorted.csv                  # US national "All causes" data sorted chronologically
+│   ├── US_include_exclude_all.csv     # US national data for the 10 individual causes
+│   ├── exclude_states_only_all.csv    # Individual states/DC with "All causes" totals
+│   ├── rates_by_state.csv             # State mortality rates for 1999, 2017, and change
+│   ├── all_state_first_last.csv       # State "All causes" records for 1999 and 2017
+│   ├── cause_rates.csv                # Annual US age-adjusted rates pivoted by cause
+│   ├── heart.csv                      # US national heart-disease records (1999–2017)
+│   └── cancer.csv                     # US national cancer records (1999–2017)
 ├── pictures/                      # Exported SVG visualizations
 └── LICENSE                        # MIT License
 ```
@@ -86,6 +93,13 @@ The raw dataset originates from the CDC/NCHS dataset **[NCHS - Leading Causes of
 | `new_df.csv` | 9,690 × 7 | Enriched version of `exclude_states_exclude_all` with an added `Average Deaths` column showing each state's annual average deaths across all 10 specific leading causes for that year. |
 | `US_aggregate.csv` | 19 × 6 | Filtered from `include_all` where `State == 'United States'`, containing national annual `All causes` deaths and age-adjusted death rates from 1999 to 2017. |
 | `US_sorted.csv` | 19 × 6 | Chronologically sorted version of `US_aggregate` ordered by `Year` (1999–2017), used for plotting the overall US age-adjusted mortality rate trend. |
+| `US_include_exclude_all.csv` | 190 × 6 | National records for the 10 leading individual causes, with `All causes` excluded and `United States` retained. Contains 19 annual observations for each cause from 1999 to 2017. |
+| `exclude_states_only_all.csv` | 969 × 6 | State-level subset of `All causes` records for the 50 states and District of Columbia, with the `United States` aggregate excluded. |
+| `rates_by_state.csv` | 51 × 4 | State comparison table containing the 1999 and 2017 age-adjusted death rates and the change between those years for each state/DC jurisdiction. |
+| `all_state_first_last.csv` | 102 × 6 | First and last-year `All causes` records for every state and District of Columbia, used to compare mortality levels between 1999 and 2017. |
+| `cause_rates.csv` | 19 × 10 | Wide-format national age-adjusted death-rate table with one row per year (1999–2017) and a separate column for each of the 10 leading causes. |
+| `heart.csv` | 19 × 6 | National heart-disease records from 1999 to 2017, containing annual deaths and age-adjusted death rates for `United States`. |
+| `cancer.csv` | 19 × 6 | National cancer records from 1999 to 2017, containing annual deaths and age-adjusted death rates for `United States`. |
 
 > **Note:** Original sources and data definitions should be verified against the NCHS documentation before formal or published use.
 
